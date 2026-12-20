@@ -362,5 +362,14 @@
     "pricing": "free",
     "description": "It's a blog of a recently retired 32-year-old software developer doing indie hacking with all the newly found free time. The blog's main theme is tech, nomadic lifestyle, and financial independence. Served with a pinch of Eastern European humor.",
     "external_link": "https://nazavo.com/"
+  },
+  {
+    "name": "Validate a branded AI poster workflow (Chinese)",
+    "categories": [
+      "blog"
+    ],
+    "pricing": "free",
+    "description": "Test a menu-poster service with one product photo, a small trial, and print-ready acceptance checks.",
+    "external_link": "https://docs.acedata.cloud/zh-Hans/use-cases/branded-ai-studio-poster-workflow"
   }
 ]
